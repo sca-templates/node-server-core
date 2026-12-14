@@ -27,7 +27,7 @@ permissions:
 jobs:
   notify:
     name: Notify release
-    uses: sca-templates/CI-CD-Templates/.github/workflows/shared-changelog-notify.yml@684819efa838ed7f653723f9f58ed18c48697b37 # v3.5.0
+    uses: sca-templates/CI-CD-Templates/.github/workflows/shared-changelog-notify.yml@1d9c097b3123250c536be14e55d7106873f3e91e # v3.5.1
     with:
       platform: ${{ inputs.platform || 'slack' }}
       summary-lines: ${{ inputs.summary-lines || 7 }}
